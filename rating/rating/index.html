@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рейтинг промышленной отрасли</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="left-bar">
+            <div class="left-bar__top">
+                <button class="burger-btn" id="burger-btn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <header class="header">
+                <button class="burger-btn" id="burger-btn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="header__nav">
+                    <a href="/" class="logo">
+                        <img src="img/logo.svg" alt="Ассоциация развития информационныз технологий Республики Башкортостан" class="logo__desktop">
+                        <img src="img/logo_mobile.svg" alt="Ассоциация развития информационныз технологий Республики Башкортостан" class="logo__mobile">
+                    </a>
+                    <nav class="nav">
+                        <a class="nav__link" href="#">Решения</a>
+                        <a class="nav__link" href="#">Услуги</a>
+                        <a class="nav__link" href="#">Проекты</a>
+                        <a class="nav__link" href="#">Ассоциации</a>
+                        <a class="nav__link" href="#">Новости</a>
+                        <a class="nav__link" href="../../index/index.html">Index</a>
+                    </nav>
+                </div>
+
+                <div class="header__actions">
+                    <div id="search-btn" class="headerlink headerlink_search hoverable">
+                        <a class="link-icon link-icon_search"></a>
+                    </div>
+                    <div class="headerlink headerlink_personal hoverable">
+                        <a href="/auth/" class="link-icon link-icon_personal"></a>
+                    </div>
+                    <div id="call-request-btn" class="headerlink headerlink_call_request hoverable">
+                        <a class="link">Оставить заявку</a>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main">
+                <div class="container">
+                    <h1 class="page-title">Рейтинг сайтов промышленной отрасли</h1>
+                    <div class="rating-layout">
+                        <div class="rating-table-wrap">
+                            <div class="rating-table">
+                                <div class="rating-head">
+                                    <span class="col-num">№</span>
+                                    <span class="col-name">Название</span>
+                                    <span class="col-weight">
+                                        Общий вес
+                                        <button class="tooltip-btn" aria-label="Подсказка">
+                                            <img src="img/help-circle.svg" alt="" class="icon-help">
+                                        </button>
+                                    </span>
+                                    <span class="col-checklist">
+                                        Кол-во пунктов по чек-листу
+                                        <button class="tooltip-btn" aria-label="Подсказка">
+                                            <img src="img/help-circle.svg" alt="" class="icon-help">
+                                        </button>
+                                    </span>
+                                    <span class="col-company"></span>
+                                </div>
+
+                                    <div class="rating-row">
+                                    <span class="col-num row-num">
+                                        <span class="rating-row__label">Номер в рейтинге</span>1</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «КВАДРИТ»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>46</span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>47 из 92</span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>2</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «НПП УРАЛНЕФТЕГАЗДИАГНОСТИКА»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>3</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО НПФ «Экситон-автоматика»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>4</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «ГАЗНЕФТЕПРОМСЕРВИС»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>5</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">АО «Нефтемонтаждиагностика»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>6</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО Научно-ПФ «Газкомплектстрой»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>7</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «БурГеоИнжиниринг»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>8</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">АО «БУРСЕРВИС-ЗБС»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес<img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>9</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «Гпа Инжиниринг Уфа»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-row">
+                                    <span class="col-num row-num row-num--gray">
+                                        <span class="rating-row__label">Номер в рейтинге</span>10</span>
+                                    <div class="col-name">
+                                        <span class="rating-row__label">Название</span>
+                                        <span class="row-company-name">ООО «НПП ОЗНА-Инжиниринг»</span>
+                                        <span class="rating-row__label rating-row__label--url">Ссылка на сайт</span>
+                                        <span class="row-company-url">адрессайта.ру</span>
+                                    </div>
+                                    <span class="col-weight row-value">
+                                        <span class="rating-row__label">Общий вес <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        46
+                                    </span>
+                                    <span class="col-checklist row-value">
+                                        <span class="rating-row__label">Кол-во пунктов по чек-листу <img src="img/help-circle.svg" alt="" class="icon-help"></span>
+                                        47 из 92
+                                    </span>
+                                    <div class="col-company">
+                                        <span class="row-your-company">Ваша компания?</span>
+                                        <span class="row-report-link">Получить подробный отчет</span>
+                                    </div>
+                                </div>
+
+                                <div class="rating-pagination">
+                                    <div class="pagination-pages">
+                                        <span class="page-item page-item--active">1</span>
+                                        <span class="page-item">2</span>
+                                        <span class="page-item">3</span>
+                                        <span class="page-item page-item--dots">...</span>
+                                        <span class="page-item">10</span>
+                                    </div>
+                                    <button class="btn-show-more">Показать еще</button>
+                                    <div class="per-page">
+                                        <span class="per-page-label">Показывать по:</span>
+                                        <span class="per-page-item per-page-item--active">5</span>
+                                        <span class="per-page-item">10</span>
+                                        <span class="per-page-item">20</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <aside class="rating-sidebar">
+                            <div class="sidebar-meta">
+                                <div class="sidebar-meta__item">
+                                    <span class="sidebar-meta__label">Дата:</span>
+                                    <span class="sidebar-meta__value">14 декабря 2025</span>
+                                </div>
+                                <div class="sidebar-meta__item">
+                                    <span class="sidebar-meta__label">Организатор:</span>
+                                    <span class="sidebar-meta__value sidebar-meta__value--org">Вебпространство</span>
+                                </div>
+                            </div>
+
+                            <div class="sidebar-rule">
+                                <span class="sidebar-rule__title">Правило</span>
+                                <a href="#" class="sidebar-rule__link">
+                                    <img src="img/arrow-down.svg" alt="" class="icon-arrow">
+                                </a>
+                            </div>
+
+                            <div class="sidebar-form-wrap">
+                                <h3 class="sidebar-form__title">Добавить сайт</h3>
+                                <div class="sidebar-form">
+                                    <input class="form-input" type="text" id="name" name="name" placeholder="Ваше имя">
+                                    <input class="form-input" type="tel" id="phone" name="phone" placeholder="Ваш телефон">
+                                    <input class="form-input" type="email" id="email" name="email" placeholder="Email">
+                                    <input class="form-input" type="text" id="position" name="position" placeholder="Должность">
+                                    <input class="form-input" type="url" id="site" name="site" placeholder="Сайт">
+
+                                    <label class="form-checkbox" for="agree">
+                                        <input type="checkbox" class="form-checkbox__input" id="agree" name="agree">
+                                        <span class="form-checkbox__box"></span>
+                                        <span class="form-checkbox__text">
+                                            Я принимаю условия передачи
+                                            <a href="#" class="form-checkbox__link">персональных данных</a>
+                                        </span>
+                                    </label>
+
+                                    <button class="btn-submit" type="button">Оставить заявку</button>
+                                </div>
+                            </div>
+
+                            <div class="btn-contact">
+                                <span class="btn-contact__main">Напишите нам,</span>
+                                <span class="btn-contact__sub">если у вас есть вопросы</span>
+                            </div>
+
+                        </aside>
+                    </div>
+                    <section class="other-ratings">
+                        <h2 class="other-ratings__title">Другие рейтинги</h2>
+                        <div class="other-ratings__list">
+                            <div class="other-ratings__row">
+                                <span class="other-ratings__date">14 декабря 2023</span>
+                                <span class="other-ratings__name">Промышленная отрасль</span>
+                                <a href="#" class="other-ratings__link">
+                                    <img src="img/up-arrow.svg" alt="" class="icon-arrow">
+                                </a>
+                            </div>
+                            <div class="other-ratings__row">
+                                <span class="other-ratings__date">14 декабря 2023</span>
+                                <span class="other-ratings__name">Медицинская отрасль</span>
+                                <a href="#" class="other-ratings__link" >
+                                    <img src="img/up-arrow.svg" alt="" class="icon-arrow">
+                                </a>
+                            </div>
+                            <div class="other-ratings__row">
+                                <span class="other-ratings__date">14 декабря 2023</span>
+                                <span class="other-ratings__name">Образовательная отрасль</span>
+                                <a href="#" class="other-ratings__link"">
+                                    <img src="img/up-arrow.svg" alt="" class="icon-arrow">
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="rule-section">
+                        <h2 class="rule-section__title">Правило</h2>
+                        <p class="rule-section__text">Рыбатекст используется дизайнерами, проектировщиками и фронтендерами, когда нужно быстро заполнить макеты или прототипы содержимым. Это тестовый контент, который не должен нести никакого смысла, лишь показать наличие самого текста или продемонстрировать типографику в деле.</p>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer__top">
+            <a href="/" class="footer__logo">
+                <img src="img/logo.svg" alt="Логотип" class="footer__logo-img"></a>
+            <nav class="footer__nav">
+                <a href="#" class="footer__nav-link">IT-решения</a>
+                <a href="#" class="footer__nav-link">Услуги</a>
+                <a href="#" class="footer__nav-link">Проекты</a>
+                <a href="#" class="footer__nav-link">Ассоциация</a>
+                <a href="#" class="footer__nav-link">Новости</a>
+                <a href="../../index/index.html" class="footer__nav-link">Index</a>
+            </nav>
+        </div>
+        <div class="footer__bottom">
+            <span class="footer__policy">Политика конфиденциальности</span>
+            <span class="footer__dev">Разработка — Вебпространство</span>
+        </div>
+    </footer>
+</body>
+</html>
